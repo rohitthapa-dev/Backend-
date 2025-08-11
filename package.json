@@ -4,10 +4,19 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rohitthapa-dev/Backend-.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rohitthapa-dev/Backend-/issues"
+  },
+  "homepage": "https://github.com/rohitthapa-dev/Backend-#readme"
 }
